@@ -1,0 +1,76 @@
+
+```markdown
+# 🎨 Hexágono Dinâmico com SVG e CSS
+
+Este projeto apresenta uma animação fluida e colorida utilizando **SVG** e **CSS puro**, criando um hexágono composto por triângulos que mudam de cor em sequência. Ideal para aprender ou demonstrar animações vetoriais modernas e responsivas na web.
+
+## 📸 Preview
+
+![hexagono-animado](preview.png)  
+*Um hexágono estilizado com transições de cor suaves e interativas.*
+
+## 🚀 Funcionalidades
+
+- ✅ Animação contínua com transição de cores
+- ✅ Delay individual por triângulo para efeito de onda
+- ✅ Pausa da animação ao passar o mouse
+- ✅ Design responsivo e leve
+- ✅ Compatível com navegadores modernos
+
+## 🧱 Tecnologias Utilizadas
+
+- **HTML5**
+- **CSS3**
+- **SVG (Scalable Vector Graphics)**
+
+## 📂 Estrutura do Projeto
+
+```
+hexagono-dinamico/
+├── index.html
+├── style.css
+└── README.md
+```
+
+## 🛠️ Como Rodar Localmente
+
+1. Clone ou baixe este repositório
+2. Abra o projeto no VS Code
+3. Instale a extensão **Live Server** (opcional)
+4. Clique com o botão direito em `index.html` → **"Open with Live Server"**
+5. Pronto! O hexágono animado aparecerá no navegador
+
+## 🌐 Publicar com GitHub Pages
+
+1. Faça o push do projeto para o GitHub
+2. Vá até as configurações do repositório
+3. Encontre a seção **Pages**
+4. Em **Source**, selecione a branch `main` e a pasta `/root`
+5. Clique em **Save**
+6. O GitHub gerará um link como:  
+   `https://seu-usuario.github.io/hexagono-dinamico/`
+
+## 🎨 Personalização
+
+Você pode alterar facilmente:
+
+- As **cores** da animação no `@keyframes colorCycle`
+- O **formato** do SVG substituindo os caminhos (`<path>`)
+- O **tempo de delay** ajustando os valores em `animation-delay`
+- O **tamanho** do hexágono usando `viewBox` e `width: 100%`
+
+## 📱 Responsividade
+
+O SVG utiliza `viewBox` e `width: 100%`, o que garante adaptação a diferentes telas. Para melhorar ainda mais:
+
+- Use `max-width` no container
+- Evite valores fixos em `px`
+- Adicione media queries se quiser adaptar o layout ao mobile
+
+## 📌 Créditos
+
+Projeto desenvolvido por **Alessandra Cardozo** com 💙 e criatividade.  
+Inspirado por exemplos de animação SVG do [TutsPlus Web Design](https://webdesign.tutsplus.com/).
+
+---
+
